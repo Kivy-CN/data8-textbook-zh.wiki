@@ -1,3 +1,5 @@
+# KivyCN 学习资源
+
 + [Think Python 中文第二版](https://github.com/Kivy-CN/ThinkPython-CN)
 + [UCB CS61a 教材：SICP Python](https://github.com/Kivy-CN/sicp-py-zh)
 + [Tutorialspoint NumPy 教程](https://github.com/Kivy-CN/ts-numpy-tut-zh)
